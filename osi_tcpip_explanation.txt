@@ -1,0 +1,19 @@
+OSI has 7layers
+1.physical-ethernet-signal jamming
+2.data link-ARP-MAC spoofing
+3.networking-IP-IP spoofing
+4.Transport-TCP-SYN flood
+5.session-RPC_session hijacking
+6.presentation-TLS-downgrade attack
+7.Application-HTTP-SQL injection
+
+TCP/IP has 4 layers
+1.application
+2.transport
+3.internet
+4.network access
+
+OSI Layers5,6,7=application
+OSI layer4=transport
+OSI layer3=internet
+OSI layer1,2=network access
